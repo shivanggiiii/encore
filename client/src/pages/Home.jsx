@@ -27,7 +27,7 @@ export default function Home() {
     <>
       <section className="hero">
         <div className="container">
-          <h1>Can't go? Resell it. Want in? Find it.</h1>
+          <h1>Tickets Change Hands, Memories Stay.</h1>
           <p className="lead">
             A simple marketplace for event tickets. Search listings, pay at checkout and get the ticket
             transferred to your account.
